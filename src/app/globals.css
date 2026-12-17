@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-newsreader), Georgia, "Times New Roman", serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #ffffff;
+  color: #181716;
+}
+
+body {
+  background-color: #ffffff;
+  color: #181716;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: #181716;
+  color: #ffffff;
+}
+
+/* Classic editorial drop cap for opening Forbes biography paragraph */
+.forbes-dropcap::first-letter {
+  font-family: var(--font-serif);
+  float: left;
+  font-size: 3.15rem;
+  line-height: 0.86;
+  padding-right: 0.22rem;
+  padding-top: 0.14rem;
+  font-weight: 600;
+  color: #181716;
+}
