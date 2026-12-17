@@ -36,7 +36,7 @@ export const FORBES_PROFILE = {
   subheadline:
     "Building safer autonomous AI software, next-generation digital payment tools, automated security systems, and modern consumer brands for a global audience.",
   location: "Pakistan · Operating Globally",
-  linkedinUrl: "https://www.linkedin.com/in/awais-soomro-717b87337/",
+  linkedinUrl: "https://www.linkedin.com/in/awais-soomro-ai/",
   githubUrl: "https://github.com/xity4uu-a11y",
   githubHandle: "xity4uu-a11y",
 
