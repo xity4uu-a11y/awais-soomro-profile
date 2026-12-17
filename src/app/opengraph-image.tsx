@@ -100,7 +100,7 @@ export default function OpenGraphImage() {
             color: "#333333",
           }}
         >
-          <span>Nexus Protocol · AegisGate · Paragon Falcon · AlQasmi · Executive Profiles</span>
+          <span>Nexus Protocol · LocalPDF · VeriMandate · Sovereign Memory · Paragon Falcon</span>
           <span style={{ fontWeight: 700 }}>30+ SHIPPED BUILDS</span>
         </div>
       </div>

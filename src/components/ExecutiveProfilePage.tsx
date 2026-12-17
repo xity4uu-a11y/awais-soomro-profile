@@ -16,12 +16,12 @@ import {
   COLLABORATION_OPTIONS,
   EXPERTISE_AREAS,
   FEATURED_VENTURES,
-  FORBES_PROFILE,
+  EXECUTIVE_PROFILE,
   FeaturedVenture,
   LEADERSHIP_PRINCIPLES,
   VentureCategory,
 } from "@/data/profile";
-import { ForbesMasthead } from "./ForbesMasthead";
+import { EditorialMasthead } from "./EditorialMasthead";
 
 const FILTER_CATEGORIES: VentureCategory[] = [
   "All",
@@ -31,7 +31,7 @@ const FILTER_CATEGORIES: VentureCategory[] = [
   "Digital Products",
 ];
 
-export function ForbesProfilePage() {
+export function ExecutiveProfilePage() {
   const [activeCategory, setActiveCategory] = useState<VentureCategory>("All");
   const [selectedVenture, setSelectedVenture] = useState<FeaturedVenture | null>(null);
   const [selectedTrack, setSelectedTrack] = useState(COLLABORATION_OPTIONS[0].id);
@@ -83,37 +83,37 @@ export function ForbesProfilePage() {
 
   return (
     <div id="top" className="min-h-screen bg-white text-[#181716]">
-      <ForbesMasthead />
+      <EditorialMasthead />
 
-      {/* TOP FORBES PROFILE HEADER */}
+      {/* Editorial section */}
       <section className="border-b border-[#e2e2e2] bg-white">
         <div className="mx-auto max-w-[1220px] px-5 pb-10 pt-10 sm:px-8 sm:pb-12 sm:pt-14">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <span className="text-[11.5px] font-bold uppercase tracking-[0.16em] text-[#b81d24]">
-              {FORBES_PROFILE.editionLabel}
+              {EXECUTIVE_PROFILE.editionLabel}
             </span>
             <span className="inline-flex items-center gap-1.5 text-[12px] font-medium text-[#666666]">
               <MapPin className="h-3.5 w-3.5" />
-              {FORBES_PROFILE.location}
+              {EXECUTIVE_PROFILE.location}
             </span>
           </div>
 
           <h1 className="mt-4 font-serif text-[48px] font-semibold leading-[1.02] tracking-[-0.03em] text-[#181716] sm:text-[64px] lg:text-[72px]">
-            {FORBES_PROFILE.name}
+            {EXECUTIVE_PROFILE.name}
           </h1>
 
           <p className="mt-3 text-[19px] font-medium text-[#181716] sm:text-[22px]">
-            {FORBES_PROFILE.headlineRole}
+            {EXECUTIVE_PROFILE.headlineRole}
           </p>
 
           <p className="mt-3 max-w-3xl text-[16.5px] leading-[1.68] text-[#4a4a4a] sm:text-[18px]">
-            {FORBES_PROFILE.subheadline}
+            {EXECUTIVE_PROFILE.subheadline}
           </p>
 
           {/* Action Links Row */}
           <div className="mt-7 flex flex-wrap items-center gap-3">
             <a
-              href={FORBES_PROFILE.linkedinUrl}
+              href={EXECUTIVE_PROFILE.linkedinUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-[#181716] px-6 py-3 text-[13px] font-semibold tracking-wide text-white transition-colors hover:bg-[#333333]"
@@ -131,7 +131,7 @@ export function ForbesProfilePage() {
             </a>
 
             <a
-              href={FORBES_PROFILE.githubUrl}
+              href={EXECUTIVE_PROFILE.githubUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 border border-[#d8d8d8] bg-white px-5 py-3 text-[13px] font-medium text-[#333333] transition-colors hover:border-[#181716] hover:text-[#181716]"
@@ -142,9 +142,9 @@ export function ForbesProfilePage() {
             </a>
           </div>
 
-          {/* Signature Forbes "At A Glance" 4-Column Fact Strip */}
+          {/* Editorial section */}
           <div className="mt-10 grid grid-cols-1 divide-y divide-[#e2e2e2] border-y-2 border-[#181716] sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-4 lg:divide-x">
-            {FORBES_PROFILE.atAGlance.map((item) => (
+            {EXECUTIVE_PROFILE.atAGlance.map((item) => (
               <div key={item.label} className="py-4 sm:px-5 sm:first:pl-0">
                 <div className="text-[10.5px] font-bold uppercase tracking-[0.14em] text-[#737373]">
                   {item.label}
@@ -158,7 +158,7 @@ export function ForbesProfilePage() {
         </div>
       </section>
 
-      {/* SIGNATURE FORBES 2-COLUMN EDITORIAL SPREAD */}
+      {/* Editorial section */}
       <main className="mx-auto max-w-[1220px] px-5 py-12 sm:px-8 sm:py-16">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-14">
           {/* LEFT 8 COLUMNS: MAGAZINE STORY, EXPERTISE, FEATURED VENTURES & DIRECTORY */}
@@ -177,8 +177,8 @@ export function ForbesProfilePage() {
               </h3>
 
               <div className="mt-6 space-y-5 text-[16.5px] leading-[1.82] text-[#2e2e2e]">
-                {FORBES_PROFILE.executiveStory.map((paragraph, idx) => (
-                  <p key={idx} className={idx === 0 ? "forbes-dropcap" : ""}>
+                {EXECUTIVE_PROFILE.executiveStory.map((paragraph, idx) => (
+                  <p key={idx} className={idx === 0 ? "editorial-dropcap" : ""}>
                     {paragraph}
                   </p>
                 ))}
@@ -231,7 +231,7 @@ export function ForbesProfilePage() {
               </div>
             </section>
 
-            {/* 03 · FEATURED STORIES (FORBES PHOTOJOURNALISM CARDS) */}
+            {/* Editorial section */}
             <section id="featured" className="py-14 border-b border-[#e2e2e2]">
               <div className="flex items-center gap-3">
                 <span className="h-[2px] w-6 bg-[#b81d24]" />
@@ -277,7 +277,7 @@ export function ForbesProfilePage() {
                         </div>
                       )}
 
-                      {/* Clear Forbes Feature Text */}
+                      {/* Editorial section */}
                       <div className="md:col-span-7">
                         <div className="flex flex-wrap items-center gap-2.5">
                           <span className="text-[10.5px] font-bold uppercase tracking-[0.14em] text-[#b81d24]">
@@ -578,7 +578,7 @@ export function ForbesProfilePage() {
                   </button>
 
                   <a
-                    href={FORBES_PROFILE.linkedinUrl}
+                    href={EXECUTIVE_PROFILE.linkedinUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 bg-[#181716] px-6 py-2.5 text-[12.5px] font-semibold text-white transition-colors hover:bg-[#333333]"
@@ -592,10 +592,10 @@ export function ForbesProfilePage() {
             </section>
           </div>
 
-          {/* RIGHT 4 COLUMNS: STICKY FORBES "FAST FACTS & EXPERTISE" SIDEBAR */}
+          {/* Editorial section */}
           <aside className="lg:col-span-4">
             <div className="space-y-8 lg:sticky lg:top-24">
-              {/* Forbes Signature Fast Facts Card */}
+              {/* Editorial section */}
               <div className="border border-[#e2e2e2] border-t-[4px] border-t-[#181716] bg-[#fafafa] p-6">
                 <div className="flex items-center justify-between border-b border-[#e2e2e2] pb-4">
                   <div>
@@ -603,7 +603,7 @@ export function ForbesProfilePage() {
                       Executive Snapshot
                     </div>
                     <div className="mt-1 font-serif text-[24px] font-semibold text-[#181716]">
-                      {FORBES_PROFILE.name}
+                      {EXECUTIVE_PROFILE.name}
                     </div>
                   </div>
                   <div className="flex h-12 w-12 items-center justify-center border border-[#181716] bg-white font-serif text-lg font-semibold tracking-tight text-[#181716]">
@@ -613,7 +613,7 @@ export function ForbesProfilePage() {
 
                 {/* Key-Value Fact Table */}
                 <dl className="divide-y divide-[#e6e6e6] py-2">
-                  {FORBES_PROFILE.fastFacts.map((fact) => (
+                  {EXECUTIVE_PROFILE.fastFacts.map((fact) => (
                     <div key={fact.label} className="py-3">
                       <dt className="text-[10.5px] font-bold uppercase tracking-[0.12em] text-[#737373]">
                         {fact.label}
@@ -627,7 +627,7 @@ export function ForbesProfilePage() {
 
                 <div className="mt-4 pt-4 border-t border-[#e2e2e2]">
                   <a
-                    href={FORBES_PROFILE.linkedinUrl}
+                    href={EXECUTIVE_PROFILE.linkedinUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex w-full items-center justify-center gap-2 bg-[#181716] px-4 py-3 text-[12.5px] font-semibold text-white transition-colors hover:bg-[#333333]"
@@ -645,7 +645,7 @@ export function ForbesProfilePage() {
                   Key Expertise
                 </h3>
                 <ul className="mt-4 space-y-3">
-                  {FORBES_PROFILE.coreExpertiseList.map((skill) => (
+                  {EXECUTIVE_PROFILE.coreExpertiseList.map((skill) => (
                     <li key={skill} className="flex items-start gap-2.5 text-[13.5px] text-[#333333]">
                       <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#b81d24]" strokeWidth={1.75} />
                       <span>{skill}</span>
@@ -659,7 +659,7 @@ export function ForbesProfilePage() {
                   </div>
                   <div className="mt-3 flex flex-col gap-2.5">
                     <a
-                      href={FORBES_PROFILE.linkedinUrl}
+                      href={EXECUTIVE_PROFILE.linkedinUrl}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="flex items-center justify-between border border-[#e2e2e2] px-3.5 py-2.5 text-[13px] font-medium text-[#181716] transition-colors hover:border-[#181716]"
@@ -671,7 +671,7 @@ export function ForbesProfilePage() {
                       <ArrowUpRight className="h-3.5 w-3.5 text-[#737373]" />
                     </a>
                     <a
-                      href={FORBES_PROFILE.githubUrl}
+                      href={EXECUTIVE_PROFILE.githubUrl}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="flex items-center justify-between border border-[#e2e2e2] px-3.5 py-2.5 text-[13px] font-medium text-[#181716] transition-colors hover:border-[#181716]"
@@ -695,10 +695,10 @@ export function ForbesProfilePage() {
         <div className="mx-auto flex max-w-[1220px] flex-col items-start justify-between gap-5 px-5 sm:flex-row sm:items-center sm:px-8">
           <div>
             <div className="font-serif text-[22px] font-semibold tracking-tight text-[#181716]">
-              {FORBES_PROFILE.name}
+              {EXECUTIVE_PROFILE.name}
             </div>
             <div className="mt-0.5 text-[12.5px] text-[#666666]">
-              Official Founder Profile · {FORBES_PROFILE.location}
+              Official Founder Profile · {EXECUTIVE_PROFILE.location}
             </div>
           </div>
 
@@ -713,7 +713,7 @@ export function ForbesProfilePage() {
               Featured
             </a>
             <a
-              href={FORBES_PROFILE.linkedinUrl}
+              href={EXECUTIVE_PROFILE.linkedinUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-[#181716]"
@@ -721,19 +721,19 @@ export function ForbesProfilePage() {
               LinkedIn
             </a>
             <a
-              href={FORBES_PROFILE.githubUrl}
+              href={EXECUTIVE_PROFILE.githubUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-[#181716]"
             >
               GitHub
             </a>
-            <span className="text-[#888888]">© 2026 {FORBES_PROFILE.name}</span>
+            <span className="text-[#888888]">© 2026 {EXECUTIVE_PROFILE.name}</span>
           </div>
         </div>
       </footer>
 
-      {/* CRISP WHITE FORBES PROJECT BRIEF MODAL */}
+      {/* Editorial section */}
       {selectedVenture && (
         <div
           className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4 backdrop-blur-[2px]"
@@ -829,7 +829,7 @@ export function ForbesProfilePage() {
                 </a>
               )}
               <a
-                href={FORBES_PROFILE.linkedinUrl}
+                href={EXECUTIVE_PROFILE.linkedinUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 px-3 py-2.5 text-[12.5px] font-semibold text-[#b81d24] hover:underline"

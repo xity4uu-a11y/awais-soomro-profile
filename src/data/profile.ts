@@ -29,46 +29,46 @@ export interface ExpertiseArea {
   examples: string[];
 }
 
-export const FORBES_PROFILE = {
+export const EXECUTIVE_PROFILE = {
   name: "Awais Soomro",
   editionLabel: "FOUNDER PROFILE · TECHNOLOGY, AI & VENTURES",
   headlineRole: "AI Founder, Software Architect & Venture Builder",
   subheadline:
-    "Building safer autonomous AI software, next-generation digital payment tools, automated security systems, and modern consumer brands for a global audience.",
+    "Building safer autonomous AI software, next-generation digital payment tools, zero-upload browser utilities, automated security systems, and modern consumer brands for a global audience.",
   location: "Pakistan · Operating Globally",
   linkedinUrl: "https://www.linkedin.com/in/awais-soomro-ai/",
   githubUrl: "https://github.com/xity4uu-a11y",
   githubHandle: "xity4uu-a11y",
 
   atAGlance: [
-    { label: "Primary Focus", value: "AI Products & Ventures" },
+    { label: "Primary Focus", value: "AI Systems & Ventures" },
     { label: "Flagship Initiatives", value: "Nexus Protocol & Paragon Falcon" },
-    { label: "Published Work", value: "30+ Software & Web Projects" },
+    { label: "Published Work", value: "30+ Open-Source & Live Builds" },
     { label: "Market Reach", value: "Global (US, EU, UAE & South Asia)" },
   ],
 
   executiveStory: [
-    "Awais Soomro is an independent founder, software builder, and venture architect working at the intersection of artificial intelligence, software security, and modern digital business. Operating from Pakistan with a global outlook, he focuses on turning ambitious ideas into real, working products that solve practical business problems.",
-    "While much of the tech industry focuses on short-lived AI demos, Awais builds the practical infrastructure that businesses actually need to adopt AI safely: systems that let autonomous software tools verify work and settle micro-payments, enterprise safety controls that stop AI mistakes before they reach live company data, and automated security tools that find hidden vulnerabilities before launch.",
-    "Beyond software infrastructure, he brings the same sharp product discipline to consumer commerce and executive branding — launching contemporary direct-to-consumer fashion brands like Paragon Falcon and AlQasmi, building everyday digital apps like VelvetRead and 3AM Club, and designing bespoke executive web profiles for prominent founders and business leaders.",
+    "Awais Soomro is an independent founder, software builder, and venture architect working at the intersection of artificial intelligence, software security, local-first engineering, and modern digital business. Operating from Pakistan with a global outlook, he focuses on turning ambitious ideas into real, working products that solve practical business problems.",
+    "While much of the tech industry focuses on short-lived AI demos, Awais builds the practical infrastructure that businesses and individuals actually rely on: systems that let autonomous software tools verify work and settle micro-payments, cryptographic capability firewalls and enterprise safety controls that stop AI mistakes before they reach live company data, and zero-upload browser tools like LocalPDF that replace paywalled cloud editors.",
+    "Beyond software infrastructure, he brings the same sharp product discipline to consumer commerce and executive branding — launching contemporary direct-to-consumer fashion brands like Paragon Falcon and AlQasmi, building everyday digital apps like LocalPDF, VelvetRead, and 3AM Club, and designing bespoke executive web profiles for prominent founders and business leaders.",
   ],
 
   fastFacts: [
     { label: "Role", value: "Founder & Product Architect" },
     { label: "Based In", value: "Pakistan (Global Remote)" },
-    { label: "Specialties", value: "AI Infrastructure, Security & D2C" },
-    { label: "Live Deployments", value: "Nexus, Paragon Falcon, AlQasmi, VelvetRead" },
-    { label: "Core Stack", value: "Next.js, TypeScript, Python, Rust" },
+    { label: "Specialties", value: "AI Infra, Security, Local-First & D2C" },
+    { label: "Live Deployments", value: "Nexus, LocalPDF, Paragon Falcon, AlQasmi" },
+    { label: "Core Stack", value: "TypeScript, Next.js, Python, Rust, Go" },
     { label: "Open To", value: "Partnerships, Advisory & Flagship Builds" },
   ],
 
   coreExpertiseList: [
     "Autonomous AI & Payment Infrastructure",
-    "Enterprise AI Governance & Safety Controls",
+    "Enterprise AI Governance & Agent Firewalls",
+    "Zero-Upload Browser & Document Engines (PDF)",
     "Automated Code Security & Compliance Tools",
-    "Full-Stack Web Apps & SaaS Platforms",
+    "Local-First Rust, Go & Encrypted Desktop Systems",
     "Direct-to-Consumer (D2C) Brand Architecture",
-    "Executive Digital Profiles & Brand Flagships",
   ],
 };
 
@@ -84,8 +84,8 @@ export const EXPERTISE_AREAS: ExpertiseArea[] = [
     number: "02",
     title: "Enterprise AI Safety & Cybersecurity",
     summary:
-      "Building practical guardrails for companies using AI — including instant emergency stop controls, automated bug and security scanners, European compliance tools, and private offline-first software.",
-    examples: ["AegisGate", "Audit Arena", "Autonomous Red Team", "CRA-Desk"],
+      "Building practical guardrails for companies using AI — including cryptographic capability firewalls, MCP security proxies, instant emergency stop controls, pre-release security gates, and private offline-first software.",
+    examples: ["VeriMandate", "Bastion", "AegisGate", "CRA-Desk"],
   },
   {
     number: "03",
@@ -96,10 +96,10 @@ export const EXPERTISE_AREAS: ExpertiseArea[] = [
   },
   {
     number: "04",
-    title: "Consumer Apps & Executive Web Profiles",
+    title: "Browser-Local Tools & Executive Profiles",
     summary:
-      "Crafting fast, memorable web applications and bespoke digital profiles for founders, investors, and executives who want their online presence to command immediate global credibility.",
-    examples: ["Executive Monographs", "VelvetRead", "3AM Club"],
+      "Crafting zero-upload browser engines like LocalPDF, encrypted Rust/Go desktop utilities, everyday web apps, and bespoke executive digital profiles built for immediate global credibility.",
+    examples: ["LocalPDF", "Sovereign Memory", "FrameLoop", "Executive Profiles"],
   },
 ];
 
@@ -225,21 +225,61 @@ export const FEATURED_VENTURES: FeaturedVenture[] = [
     year: "2026",
   },
   {
+    id: "localpdf",
+    tag: "OPEN-SOURCE BROWSER ENGINE",
+    category: "Digital Products",
+    name: "LocalPDF",
+    headline: "A 100% browser-local PDF editor with automatic font matching, logo swapping, signatures, and zero uploads.",
+    summary:
+      "Most online PDF editors require uploading sensitive invoices, resumes, or contracts to remote servers and lock downloads behind paywalls. LocalPDF runs entirely inside browser memory using PDF.js and pdf-lib — automatically matching embedded fonts and background colors for clean inline editing.",
+    whyItMatters:
+      "Professionals and businesses can edit real PDFs, swap headers or logos, sign documents, and merge pages in seconds with zero server uploads, zero accounts, and zero watermarks.",
+    highlights: [
+      "Automatic embedded font-family/weight matching plus canvas background and ink color sampling.",
+      "Supports inline text replacement, two-click logo swapping, whiteout, signatures, and page merging.",
+      "MIT open-source with Vitest test suite, validated preset packs, and an instant live browser app.",
+    ],
+    status: "Open Source & Live Demo",
+    liveUrl: "https://xity4uu-a11y.github.io/localpdf/",
+    repoUrl: "https://github.com/xity4uu-a11y/localpdf",
+    year: "2026",
+  },
+  {
+    id: "verimandate-bastion",
+    tag: "AGENT SECURITY & DEVSECOPS",
+    category: "AI Safety & Security",
+    name: "VeriMandate & Bastion",
+    headline: "Cryptographic capability firewalls for AI agents and Ed25519-signed pre-release security gates.",
+    summary:
+      "VeriMandate enforces cryptographic capabilities, dynamic information-flow taint tracking, MCP JSON-RPC 2.0 inspection, and tamper-evident Ed25519 Merkle flight logs on autonomous agents. Bastion complements it with a three-stage pre-release security gate combining secret scanning, adversarial diff audits, and signed release certificates.",
+    whyItMatters:
+      "Gives engineering teams verifiable, open-source cryptographic proof over what AI agents and CI/CD pipelines can touch before anything ships to production.",
+    highlights: [
+      "VeriMandate inspects live MCP JSON-RPC 2.0 traffic with tamper-evident Ed25519 Merkle logs.",
+      "Bastion runs secret scanning, Hunter/Verifier code audits, and Ed25519 release attestations.",
+      "Both repositories are MIT open-source and backed by full automated verification suites.",
+    ],
+    status: "Open Source",
+    repoUrl: "https://github.com/xity4uu-a11y/verimandate",
+    year: "2026",
+  },
+  {
     id: "sovereign-memory",
-    tag: "PRIVACY SOFTWARE",
+    tag: "PRIVACY SOFTWARE · RUST",
     category: "AI Safety & Security",
     name: "Sovereign Memory",
     headline: "An encrypted personal digital memory that runs 100% offline on your own computer.",
     summary:
-      "Built in Rust for speed and privacy, Sovereign Memory lets users search their documents, notes, and work history using local AI models — protected by strong encryption with zero cloud tracking or monthly subscriptions.",
+      "Built in Rust and Tauri v2 for speed and privacy, Sovereign Memory lets users search their screen OCR, documents, Git history, and notes using local Ollama models — protected by Argon2id and AES-256-GCM encryption with zero cloud tracking or subscriptions.",
     whyItMatters:
       "Professionals want the convenience of AI search across their work without handing confidential files to cloud servers.",
     highlights: [
-      "Zero cloud dependency — all indexing, encryption, and AI search run locally on-device.",
-      "Protected with industry-standard Argon2id and AES-256 encryption.",
-      "Lightweight native desktop footprint powered by Rust and Tauri.",
+      "Zero cloud dependency — SQLite FTS5, sqlite-vec, encryption, and local LLM Q&A run on-device.",
+      "Protected with industry-standard Argon2id key derivation and AES-256-GCM encryption.",
+      "MIT open-source native desktop footprint powered by Rust and Tauri v2.",
     ],
-    status: "Private R&D",
+    status: "Open Source",
+    repoUrl: "https://github.com/xity4uu-a11y/sovereign-memory",
     year: "2026",
   },
   {

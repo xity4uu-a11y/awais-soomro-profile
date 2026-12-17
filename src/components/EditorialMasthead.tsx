@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { ArrowUpRight, Menu, X } from "lucide-react";
-import { FORBES_PROFILE } from "@/data/profile";
+import { EXECUTIVE_PROFILE } from "@/data/profile";
 
 const NAV_LINKS = [
   { label: "Profile", href: "#overview" },
@@ -12,7 +12,7 @@ const NAV_LINKS = [
   { label: "Connect", href: "#connect" },
 ];
 
-export function ForbesMasthead() {
+export function EditorialMasthead() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
@@ -47,7 +47,7 @@ export function ForbesMasthead() {
         {/* Right CTA */}
         <div className="flex items-center gap-3">
           <a
-            href={FORBES_PROFILE.linkedinUrl}
+            href={EXECUTIVE_PROFILE.linkedinUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="hidden items-center gap-1.5 bg-[#181716] px-4 py-2 text-[12px] font-semibold tracking-wide text-white transition-colors hover:bg-[#333333] sm:inline-flex"
@@ -82,7 +82,7 @@ export function ForbesMasthead() {
               </a>
             ))}
             <a
-              href={FORBES_PROFILE.linkedinUrl}
+              href={EXECUTIVE_PROFILE.linkedinUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="mt-2 inline-flex w-fit items-center gap-1.5 bg-[#181716] px-4 py-2.5 text-xs font-semibold text-white"

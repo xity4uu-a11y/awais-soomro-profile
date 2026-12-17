@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
-import { FORBES_PROFILE } from "@/data/profile";
+import { EXECUTIVE_PROFILE } from "@/data/profile";
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://awais-soomro.vercel.app";
 
@@ -11,19 +11,22 @@ export const metadata: Metadata = {
     template: "%s | Awais Soomro",
   },
   description:
-    "Official executive profile of Awais Soomro — AI founder, software architect, and venture builder creating Nexus Protocol, AegisGate, Paragon Falcon, AlQasmi, and modern digital products.",
+    "Official executive profile of Awais Soomro — AI founder, software architect, and venture builder creating Nexus Protocol, LocalPDF, VeriMandate, Sovereign Memory, Paragon Falcon, and modern digital products.",
   keywords: [
     "Awais Soomro",
     "AI Founder",
     "Venture Builder",
     "Nexus Protocol",
+    "LocalPDF",
+    "VeriMandate",
+    "Sovereign Memory",
     "AegisGate",
     "Paragon Falcon",
     "AlQasmi",
     "Executive Profile",
     "Software Architect Pakistan",
   ],
-  authors: [{ name: "Awais Soomro", url: FORBES_PROFILE.linkedinUrl }],
+  authors: [{ name: "Awais Soomro", url: EXECUTIVE_PROFILE.linkedinUrl }],
   creator: "Awais Soomro",
   openGraph: {
     type: "profile",
@@ -31,12 +34,12 @@ export const metadata: Metadata = {
     url: SITE_URL,
     siteName: "Awais Soomro — Official Founder Profile",
     title: "Awais Soomro — AI Founder, Software Architect & Venture Builder",
-    description: FORBES_PROFILE.subheadline,
+    description: EXECUTIVE_PROFILE.subheadline,
   },
   twitter: {
     card: "summary_large_image",
     title: "Awais Soomro — AI Founder & Venture Builder",
-    description: FORBES_PROFILE.subheadline,
+    description: EXECUTIVE_PROFILE.subheadline,
   },
   robots: {
     index: true,
@@ -51,12 +54,12 @@ export const viewport: Viewport = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
-  name: FORBES_PROFILE.name,
-  jobTitle: FORBES_PROFILE.headlineRole,
-  description: FORBES_PROFILE.subheadline,
+  name: EXECUTIVE_PROFILE.name,
+  jobTitle: EXECUTIVE_PROFILE.headlineRole,
+  description: EXECUTIVE_PROFILE.subheadline,
   url: SITE_URL,
-  sameAs: [FORBES_PROFILE.linkedinUrl, FORBES_PROFILE.githubUrl],
-  knowsAbout: FORBES_PROFILE.coreExpertiseList,
+  sameAs: [EXECUTIVE_PROFILE.linkedinUrl, EXECUTIVE_PROFILE.githubUrl],
+  knowsAbout: EXECUTIVE_PROFILE.coreExpertiseList,
 };
 
 export default function RootLayout({

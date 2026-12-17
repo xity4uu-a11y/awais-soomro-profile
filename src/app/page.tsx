@@ -1,6 +1,6 @@
 import React from "react";
-import { ForbesProfilePage } from "@/components/ForbesProfilePage";
+import { ExecutiveProfilePage } from "@/components/ExecutiveProfilePage";
 
 export default function HomePage() {
-  return <ForbesProfilePage />;
+  return <ExecutiveProfilePage />;
 }
