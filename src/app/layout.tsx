@@ -22,7 +22,6 @@ export const metadata: Metadata = {
     "Sovereign Memory",
     "AegisGate",
     "Paragon Falcon",
-    "AlQasmi",
     "Executive Profile",
     "Software Architect Pakistan",
   ],

@@ -17,6 +17,7 @@ export interface FeaturedVenture {
   status: "Live Website" | "Open Source & Live Demo" | "Open Source" | "Private R&D";
   image?: string;
   imageCaption?: string;
+  isLogoPlate?: boolean;
   liveUrl?: string;
   repoUrl?: string;
   year: string;
@@ -50,14 +51,14 @@ export const EXECUTIVE_PROFILE = {
   executiveStory: [
     "Awais Soomro is an independent founder, software builder, and venture architect working at the intersection of artificial intelligence, software security, local-first engineering, and modern digital business. Operating from Pakistan with a global outlook, he focuses on turning ambitious ideas into real, working products that solve practical business problems.",
     "While much of the tech industry focuses on short-lived AI demos, Awais builds the practical infrastructure that businesses and individuals actually rely on: systems that let autonomous software tools verify work and settle micro-payments, cryptographic capability firewalls and enterprise safety controls that stop AI mistakes before they reach live company data, and zero-upload browser tools like LocalPDF that replace paywalled cloud editors.",
-    "Beyond software infrastructure, he brings the same sharp product discipline to consumer commerce and executive branding — launching contemporary direct-to-consumer fashion brands like Paragon Falcon and AlQasmi, building everyday digital apps like LocalPDF, VelvetRead, and 3AM Club, and designing bespoke executive web profiles for prominent founders and business leaders.",
+    "Beyond software infrastructure, he brings the same sharp product discipline to consumer commerce and executive branding — launching contemporary direct-to-consumer fashion brand Paragon Falcon, building everyday digital apps like LocalPDF, VelvetRead, and 3AM Club, and designing bespoke executive web profiles for prominent founders and business leaders.",
   ],
 
   fastFacts: [
     { label: "Role", value: "Founder & Product Architect" },
     { label: "Based In", value: "Pakistan (Global Remote)" },
     { label: "Specialties", value: "AI Infra, Security, Local-First & D2C" },
-    { label: "Live Deployments", value: "Nexus, LocalPDF, Paragon Falcon, AlQasmi" },
+    { label: "Live Deployments", value: "Nexus, LocalPDF, Paragon Falcon, VelvetRead" },
     { label: "Core Stack", value: "TypeScript, Next.js, Python, Rust, Go" },
     { label: "Open To", value: "Partnerships, Advisory & Flagship Builds" },
   ],
@@ -92,7 +93,7 @@ export const EXPERTISE_AREAS: ExpertiseArea[] = [
     title: "Modern Consumer Brands & E-Commerce",
     summary:
       "Building high-margin direct-to-consumer apparel brands from scratch — combining clean editorial storefronts, disciplined product costing, local export-grade sourcing, and fast national fulfillment.",
-    examples: ["Paragon Falcon", "AlQasmi", "Flagship Fashion Storefronts"],
+    examples: ["Paragon Falcon", "Custom Next.js Commerce", "D2C Operations"],
   },
   {
     number: "04",
@@ -120,8 +121,9 @@ export const FEATURED_VENTURES: FeaturedVenture[] = [
       "Backed by an interactive public sandbox so engineering teams can test it live.",
     ],
     status: "Open Source & Live Demo",
-    image: "/images/plate-nexus.jpg",
-    imageCaption: "Nexus Protocol — Automated payment clearing and trust architecture for AI software.",
+    image: "/images/nexus-logo-seal.svg",
+    isLogoPlate: true,
+    imageCaption: "Nexus Protocol — Official Brand Seal & AI Payment Clearing Architecture.",
     liveUrl: "https://xity4uu-a11y.github.io/nexus-protocol/",
     repoUrl: "https://github.com/xity4uu-a11y/nexus-protocol",
     year: "2026",
@@ -142,8 +144,9 @@ export const FEATURED_VENTURES: FeaturedVenture[] = [
       "Built alongside complete supplier costing and investor-ready financial planning.",
     ],
     status: "Live Website",
-    image: "/images/plate-ventures.jpg",
-    imageCaption: "Paragon Falcon — Minimalist heavyweight apparel and direct-to-consumer retail architecture.",
+    image: "/images/paragon-falcon-mark-dark.png",
+    isLogoPlate: true,
+    imageCaption: "Paragon Falcon — Official Brand Mark & Minimalist Heavyweight Apparel.",
     liveUrl: "https://paragon-falcon.vercel.app",
     year: "2026",
   },
@@ -165,26 +168,6 @@ export const FEATURED_VENTURES: FeaturedVenture[] = [
     status: "Private R&D",
     image: "/images/plate-security.jpg",
     imageCaption: "AegisGate & Security Suite — Real-time containment and verification controls for enterprise software.",
-    year: "2026",
-  },
-  {
-    id: "alqasmi",
-    tag: "E-COMMERCE PLATFORM",
-    category: "Consumer Brands",
-    name: "AlQasmi & Luxury Storefronts",
-    headline: "Custom-engineered online stores built for speed, brand prestige, and founder operations.",
-    summary:
-      "Instead of relying on generic store templates, Awais builds tailored Next.js e-commerce flagships — including AlQasmi and the Humayun Alamgir flagship concept — complete with clean product storytelling and internal founder management panels.",
-    whyItMatters:
-      "Premium fashion and retail brands convert significantly better when their website feels tailored, instant, and trustworthy on mobile.",
-    highlights: [
-      "Fast page loads and editorial photography presentation built on Next.js and Vercel.",
-      "Integrated founder dashboards for tracking product margins, campaigns, and storefront operations.",
-      "Clean, open-source architecture ready to scale for regional and diaspora shoppers.",
-    ],
-    status: "Live Website",
-    liveUrl: "https://alqasmi-seven.vercel.app",
-    repoUrl: "https://github.com/xity4uu-a11y/alqasmi",
     year: "2026",
   },
   {

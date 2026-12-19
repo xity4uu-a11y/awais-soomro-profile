@@ -2,8 +2,8 @@ import fs from "fs";
 import path from "path";
 
 const IMAGES = [
-  "plate-nexus.jpg",
-  "plate-ventures.jpg",
+  "nexus-logo-seal.svg",
+  "paragon-falcon-mark-dark.png",
   "plate-security.jpg",
 ];
 

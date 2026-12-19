@@ -261,11 +261,21 @@ export function ExecutiveProfilePage() {
                             onClick={() => setSelectedVenture(venture)}
                             className="group block w-full overflow-hidden border border-[#e2e2e2] bg-[#f7f7f7] text-left"
                           >
-                            <div className="aspect-[16/10] w-full overflow-hidden">
+                            <div
+                              className={`aspect-[16/10] w-full overflow-hidden ${
+                                venture.isLogoPlate
+                                  ? "flex items-center justify-center bg-[#f8f7f4] p-8"
+                                  : ""
+                              }`}
+                            >
                               <img
                                 src={venture.image}
                                 alt={venture.name}
-                                className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                                className={
+                                  venture.isLogoPlate
+                                    ? "max-h-full max-w-[72%] object-contain transition-transform duration-500 group-hover:scale-[1.03]"
+                                    : "h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                                }
                               />
                             </div>
                           </button>
